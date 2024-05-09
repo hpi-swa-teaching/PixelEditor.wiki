@@ -1,7 +1,7 @@
 # Welcome to the PixelEditor wiki!
  ## We've collected all of our most important idioms to consider, when writing code <3
 
-   * Without a dot at the end of functions
+   * No dot at the end of functions
    * Non-defensive brackets
    * After method declarations, temporary variable declarations linebreak
    * Consider if-statement guide
