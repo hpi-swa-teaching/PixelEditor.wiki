@@ -1,4 +1,4 @@
-# Colors
+## Colors
 
 Color can be set using rgb with an alpha channel
 
@@ -19,3 +19,8 @@ windowColorToUse
 				ifFalse: [self userInterfaceTheme uniformWindowColor
 						ifNil: [Color veryVeryLightGray]])
 ```
+
+## Morphic Widgets
+
+There are multiple color pickers in the morphic framework.
+`NewColorPickerMorph new openInWorld`
