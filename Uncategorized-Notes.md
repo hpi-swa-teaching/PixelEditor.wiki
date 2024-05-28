@@ -24,3 +24,15 @@ windowColorToUse
 
 There are multiple color pickers in the morphic framework.
 `NewColorPickerMorph new openInWorld`
+
+## Util
+
+Some filout code from the workspace:
+```smalltalk
+fileOutOnAccept
+	<preference: 'File-out workspace contents on accept' 
+		categoryList: #('browsing' 'tools')
+		description: 'If true, accepting contents in a workspace will append them to a file on disk. The file name is derived from the workspace''s current window title and can thus be changed. The default name is thus ''Workspace.text''.'
+		type: #Boolean>
+	^ FileOutOnAccept ifNil: [ true ]
+```
