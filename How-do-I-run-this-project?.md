@@ -1,2 +1,11 @@
 ### When you run our PixelEditor **for the first time** one extra step is needed!
-> 1.![](https://drive.google.com/file/d/1mzWgRINuAylC2-pjer-Fb7PA55NM2rVt/view?usp=drive_link)
+> 1. Find the Workspace under Tools and open it
+
+> ![Workspace](https://github.com/hpi-swa-teaching/PixelEditor/assets/83337981/ee1e27d3-8ecc-436f-8a90-75383dc2d4ec)
+
+
+> 2. Type in "PixelEditor register" into the Workspace
+
+> ![grafik](https://github.com/hpi-swa-teaching/PixelEditor/assets/83337981/220688c4-19a6-42ac-8421-4bc026cb2f04)
+
+> 3. Select the text and press 'Cmd' + 
