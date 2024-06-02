@@ -3,7 +3,7 @@
 ***
 
 ### [For Users](https://github.com/hpi-swa-teaching/PixelEditor/wiki#for-users)
-* [Setup Guide]()
+* [Setup Guide](https://github.com/hpi-swa-teaching/PixelEditor/wiki/Setup-Guide)
 * [Get Started]()
 * [How do I run this project?]()
 
