@@ -7,5 +7,5 @@
 > ### 3. [How do I run this project?](https://github.com/hpi-swa-teaching/PixelEditor/wiki/How-do-I-run-this-project%3F)
 
 ## **For Coders:**
-Interested in the way things work?
-For further information seek the [Code documentation](https://github.com/hpi-swa-teaching/PixelEditor/wiki/Code-documentation) or our [Architectural Structure](https://github.com/hpi-swa-teaching/PixelEditor/wiki/Architectural-Structure)!
+**Interested in the way things work? For further information seek the**
+### [Code documentation](https://github.com/hpi-swa-teaching/PixelEditor/wiki/Code-documentation) or our [Architectural Structure](https://github.com/hpi-swa-teaching/PixelEditor/wiki/Architectural-Structure)!
