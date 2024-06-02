@@ -2,7 +2,7 @@
 
 ***
 
-### [For Users]()
+### [For Users](https://github.com/hpi-swa-teaching/PixelEditor/wiki#for-users)
 * [Setup Guide]()
 * [Get Started]()
 * [How do I run this project?]()
