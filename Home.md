@@ -5,3 +5,4 @@
 ##  [Setup guide](https://github.com/hpi-swa-teaching/PixelEditor/wiki/Setup) 
 ## [Getting started](https://github.com/hpi-swa-teaching/PixelEditor/wiki/Get-Started)
 ## [Usage]()
+For further information seek the [Code documentation]() or our [Architectural Structure]()
