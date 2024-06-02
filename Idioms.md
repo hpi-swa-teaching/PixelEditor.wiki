@@ -1,4 +1,3 @@
-# Welcome to the PixelEditor wiki!
  ## We've collected all of our most important idioms to consider, when writing code <3
 
    * No dot at the end of functions
