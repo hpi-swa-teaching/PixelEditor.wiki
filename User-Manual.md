@@ -1,0 +1,1 @@
+_Instructions on how to use the Editor.. How to choose colors, how to save & load images, delete colors..._
