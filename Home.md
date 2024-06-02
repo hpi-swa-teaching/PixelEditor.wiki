@@ -8,4 +8,4 @@
 
 ## **For Coders:**
 Interested in the way things work?
-For further information seek the [Code documentation]() or our [Architectural Structure]()!
+For further information seek the [Code documentation](https://github.com/hpi-swa-teaching/PixelEditor/wiki/Code-documentation) or our [Architectural Structure]()!
