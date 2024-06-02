@@ -1,4 +1,5 @@
 ### When you run our PixelEditor **for the first time** one extra step is needed!
+
 1. Find the Workspace under Tools and open it
 
 > ![Workspace](https://github.com/hpi-swa-teaching/PixelEditor/assets/83337981/ee1e27d3-8ecc-436f-8a90-75383dc2d4ec)
