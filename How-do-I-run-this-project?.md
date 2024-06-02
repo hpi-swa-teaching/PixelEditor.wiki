@@ -1,0 +1,1 @@
+1. When you run our PixelEditor **for the first time**, you have to run the command
