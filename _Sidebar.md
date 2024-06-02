@@ -9,7 +9,7 @@
 
 ***
 
-### [For Coders]()
+### [For Coders](https://github.com/hpi-swa-teaching/PixelEditor/wiki#for-coders)
 * [Code documentation]() & [Idioms & Coding Standards]()
 * [Architectural Structure]()
 
