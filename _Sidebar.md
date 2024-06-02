@@ -1,4 +1,4 @@
-## [Home](https://github.com/hpi-swa-teaching/PixelEditor/wiki/)
+### [Home](https://github.com/hpi-swa-teaching/PixelEditor/wiki/)
 
 ***
 
