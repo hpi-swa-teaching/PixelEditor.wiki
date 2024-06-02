@@ -4,8 +4,6 @@
 * [Get Started]()
 * [How do I run this project?]()
 
-***
-
 ### [For Coders]()
-* [Code documentation]() &  [Idioms & Coding Standards]()
+* [Code documentation]() & [Idioms & Coding Standards]()
 * [Architectural Structure]()
