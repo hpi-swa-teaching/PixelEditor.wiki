@@ -12,4 +12,4 @@
 
 ###   **The PixelEditor is now ready to use in the _Apps_ tab! Enjoy!**
 
-Don't know how to use our PixelEditor? Find detailed instructions in our [User Manual]()!
+Don't know how to use our PixelEditor? Find detailed instructions in our [User Manual](https://github.com/hpi-swa-teaching/PixelEditor/wiki/User-Manual)!
