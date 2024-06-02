@@ -1,5 +1,3 @@
-# Setup Guide
-
 ## Download
 
 1. Download and extract the newest squeak image
