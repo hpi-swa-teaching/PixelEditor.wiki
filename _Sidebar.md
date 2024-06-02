@@ -5,7 +5,6 @@
 ### [For Users](https://github.com/hpi-swa-teaching/PixelEditor/wiki#for-users)
 * [Setup Guide](https://github.com/hpi-swa-teaching/PixelEditor/wiki/Setup-Guide)
 * [Get Started](https://github.com/hpi-swa-teaching/PixelEditor/wiki/Get-Started)
-* [How do I run this project?](https://github.com/hpi-swa-teaching/PixelEditor/wiki/How-do-I-run-this-project%3F)
 
 ***
 
