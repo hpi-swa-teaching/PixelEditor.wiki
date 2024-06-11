@@ -12,5 +12,6 @@
 ### [For Coders](https://github.com/hpi-swa-teaching/PixelEditor/wiki#for-coders)
 * [Code documentation](https://github.com/hpi-swa-teaching/PixelEditor/wiki/Code-documentation) & [Idioms & Coding Standards](https://github.com/hpi-swa-teaching/PixelEditor/wiki/Idioms)
 * [Architectural Structure](https://github.com/hpi-swa-teaching/PixelEditor/wiki/Architectural-Structure)
+* [Git Ground-Rules](https://github.com/hpi-swa-teaching/PixelEditor/wiki/Git-Ground%E2%80%90Rules#git-ground-rules)
 
 ***
