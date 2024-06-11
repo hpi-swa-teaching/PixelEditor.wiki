@@ -25,8 +25,8 @@ _in most cases this is handled by [prettyPrint](#formatting)_
 
 ### Additional Guidelines
 - **Single Responsibility Principle**: Ensure each method or class has a single responsibility or purpose. This makes the code easier to understand and maintain.
-- **Avoid Deep Nesting**: Avoid deep nesting of blocks or conditionals. Refactor nested code into smaller methods to improve readability. See [guard clause](best-practice)
-- **Consistent Indentation**: Use consistent indentation (spaces or tabs) throughout the codebase. Configure your editor to help enforce this. See [#formatting]
+- **Avoid Deep Nesting**: Avoid deep nesting of blocks or conditionals. Refactor nested code into smaller methods to improve readability. See [Best Practices](#best-practices)
+- **Consistent Indentation**: Use consistent indentation (spaces or tabs) throughout the codebase. Configure your editor to help enforce this. See [Formatting](#formatting)
 - **Limit Line Length**: Keep line lengths reasonable, ideally under 80 characters, to enhance readability. (Or a default-sized window)
 - **Avoid Global State**: Minimize the use of global variables. Encapsulate state within classes or objects.
 - **Code Reviews**: Regularly conduct code reviews to catch issues early and ensure adherence to coding standards. See [Git](#git)
